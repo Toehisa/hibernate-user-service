@@ -7,31 +7,31 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.toehisa.userservice.data.entities.User;
-import org.toehisa.userservice.service.UserServiceImpl;
-
-import java.util.List;
-import java.util.UUID;
-
-import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.*;
-
-
 import org.springframework.http.HttpStatus;
+import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.web.server.ResponseStatusException;
 import org.toehisa.userservice.data.dto.UserRequestDto;
 import org.toehisa.userservice.data.dto.UserResponseDto;
+import org.toehisa.userservice.data.entities.User;
 import org.toehisa.userservice.data.repository.UserRepository;
+import org.toehisa.userservice.service.UserServiceImpl;
 
+import java.util.List;
 import java.util.Optional;
+import java.util.UUID;
 
+import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.*;
 
 @ExtendWith(MockitoExtension.class)
 class UserServiceImplTest {
 
     @Mock
     private UserRepository userRepository;
+
+    @Mock
+    private KafkaTemplate<String, String> kafkaTemplate;
 
     @InjectMocks
     private UserServiceImpl userService;
@@ -55,7 +55,7 @@ class UserServiceImplTest {
     }
 
     @Test
-    @DisplayName("createUser: сохраняет валидного пользователя и возвращает DTO")
+    @DisplayName("createUser: сохраняет валидного пользователя и отправляет событие в Kafka")
     void createUser_ValidDto_SavesAndReturnsDto() {
         when(userRepository.save(any(User.class))).thenReturn(validUser);
 
@@ -64,6 +64,7 @@ class UserServiceImplTest {
         assertEquals(userId, result.id());
         assertEquals("Иван", result.name());
         verify(userRepository, times(1)).save(any(User.class));
+        verify(kafkaTemplate, times(1)).send("user-events", "ivan@test.ru", "CREATE:ivan@test.ru");
     }
 
     @Test
@@ -73,6 +74,7 @@ class UserServiceImplTest {
                 () -> userService.createUser(null));
         assertEquals(HttpStatus.BAD_REQUEST, ex.getStatusCode());
         verify(userRepository, never()).save(any());
+        verifyNoInteractions(kafkaTemplate);
     }
 
     @Test
@@ -84,6 +86,7 @@ class UserServiceImplTest {
                 () -> userService.createUser(invalidDto));
         assertEquals(HttpStatus.BAD_REQUEST, ex.getStatusCode());
         verify(userRepository, never()).save(any());
+        verifyNoInteractions(kafkaTemplate);
     }
 
     @Test
@@ -144,23 +147,25 @@ class UserServiceImplTest {
     }
 
     @Test
-    @DisplayName("deleteUser: удаляет существующего пользователя")
-    void deleteUser_Exists_CallsDeleteById() {
-        when(userRepository.existsById(userId)).thenReturn(true);
+    @DisplayName("deleteUser: удаляет существующего пользователя и отправляет событие в Kafka")
+    void deleteUser_Exists_CallsDeleteAndSendsEvent() {
+        when(userRepository.findById(userId)).thenReturn(Optional.of(validUser));
 
         userService.deleteUser(userId);
 
-        verify(userRepository, times(1)).deleteById(userId);
+        verify(userRepository, times(1)).delete(validUser);
+        verify(kafkaTemplate, times(1)).send("user-events", "ivan@test.ru", "DELETE:ivan@test.ru");
     }
 
     @Test
     @DisplayName("deleteUser: 404 Not Found, если пользователя нет")
     void deleteUser_NotExists_ThrowsNotFound() {
-        when(userRepository.existsById(userId)).thenReturn(false);
+        when(userRepository.findById(userId)).thenReturn(Optional.empty());
 
         ResponseStatusException ex = assertThrows(ResponseStatusException.class,
                 () -> userService.deleteUser(userId));
         assertEquals(HttpStatus.NOT_FOUND, ex.getStatusCode());
-        verify(userRepository, never()).deleteById(any());
+        verify(userRepository, never()).delete(any());
+        verifyNoInteractions(kafkaTemplate);
     }
 }

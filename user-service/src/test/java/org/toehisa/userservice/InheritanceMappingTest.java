@@ -4,16 +4,24 @@ import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
-import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.TestInstance;
+import org.testcontainers.containers.PostgreSQLContainer;
+import org.testcontainers.junit.jupiter.Container;
+import org.testcontainers.junit.jupiter.Testcontainers;
+import org.toehisa.userservice.data.entities.User;
 
 import java.math.BigDecimal;
 import java.util.List;
 
-// Импорт общих сущностей
-import org.toehisa.userservice.data.entities.User;
-
+@Testcontainers
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
 public class InheritanceMappingTest {
+
+    @Container
+    private static final PostgreSQLContainer<?> postgres = new PostgreSQLContainer<>("postgres:16-alpine");
 
     @Test
     @DisplayName("2. SINGLE_TABLE (Одна таблица на всех)")
@@ -99,20 +107,21 @@ public class InheritanceMappingTest {
     private void runInheritanceTest(String strategyName, Class<?>[] annotatedClasses, HibernateAction action) {
         Configuration configuration = new Configuration();
 
+        configuration.setProperty("hibernate.connection.url", postgres.getJdbcUrl());
+        configuration.setProperty("hibernate.connection.username", postgres.getUsername());
+        configuration.setProperty("hibernate.connection.password", postgres.getPassword());
         configuration.setProperty("hibernate.show_sql", "false");
-
         configuration.setProperty("hibernate.hbm2ddl.auto", "create-drop");
 
         for (Class<?> clazz : annotatedClasses) {
             configuration.addAnnotatedClass(clazz);
         }
 
-        try (SessionFactory sessionFactory = configuration.buildSessionFactory(); Session session = sessionFactory.openSession()) {
+        try (SessionFactory sessionFactory = configuration.buildSessionFactory();
+             Session session = sessionFactory.openSession()) {
 
             Transaction transaction = session.beginTransaction();
-
             action.execute(session);
-
             transaction.commit();
 
             printDatabaseSchema(session, strategyName);
@@ -123,6 +132,7 @@ public class InheritanceMappingTest {
         User user = new User();
         user.setName("Валера");
         user.setLastName("Жмышенко");
+        user.setEmail("valera@example.com");
         user.setAge(25);
         session.persist(user);
         return user;

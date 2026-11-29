@@ -1,12 +1,13 @@
 package org.toehisa.userservice.service;
 
 import org.springframework.http.HttpStatus;
+import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
-import org.toehisa.userservice.data.entities.User;
 import org.toehisa.userservice.data.dto.UserRequestDto;
 import org.toehisa.userservice.data.dto.UserResponseDto;
+import org.toehisa.userservice.data.entities.User;
 import org.toehisa.userservice.data.repository.UserRepository;
 
 import java.util.List;
@@ -15,10 +16,14 @@ import java.util.UUID;
 @Service
 public class UserServiceImpl implements UserService {
 
-    private final UserRepository userRepository;
+    private static final String TOPIC = "user-events";
 
-    public UserServiceImpl(UserRepository userRepository) {
+    private final UserRepository userRepository;
+    private final KafkaTemplate<String, String> kafkaTemplate;
+
+    public UserServiceImpl(UserRepository userRepository, KafkaTemplate<String, String> kafkaTemplate) {
         this.userRepository = userRepository;
+        this.kafkaTemplate = kafkaTemplate;
     }
 
     @Override
@@ -31,7 +36,9 @@ public class UserServiceImpl implements UserService {
                 .email(dto.email())
                 .age(dto.age())
                 .build();
-        return UserResponseDto.from(userRepository.save(user));
+        User saved = userRepository.save(user);
+        kafkaTemplate.send(TOPIC, saved.getEmail(), "CREATE:" + saved.getEmail());
+        return UserResponseDto.from(saved);
     }
 
     @Override
@@ -68,10 +75,10 @@ public class UserServiceImpl implements UserService {
     @Override
     @Transactional
     public void deleteUser(UUID id) {
-        if (!userRepository.existsById(id)) {
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Пользователь не найден: " + id);
-        }
-        userRepository.deleteById(id);
+        User user = userRepository.findById(id)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Пользователь не найден: " + id));
+        userRepository.delete(user);
+        kafkaTemplate.send(TOPIC, user.getEmail(), "DELETE:" + user.getEmail());
     }
 
     private void validateDto(UserRequestDto dto) {
