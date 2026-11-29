@@ -1,0 +1,443 @@
+2026-11-29T18:32:32.324+05:00  INFO 48787 --- [main] o.t.userservice.UserServiceApplication   : Starting UserServiceApplication using Java 21.0.13.1 with PID 48787 (/home/toehisa/IdeaProjects/hibernate-user-service/user-service/target/classes started by toehisa in /home/toehisa/IdeaProjects/hibernate-user-service)
+2026-11-29T18:32:32.325+05:00 DEBUG 48787 --- [main] o.t.userservice.UserServiceApplication   : Running with Spring Boot v3.4.0, Spring v6.2.0
+2026-11-29T18:32:32.325+05:00  INFO 48787 --- [main] o.t.userservice.UserServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-29T18:32:32.556+05:00  INFO 48787 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-29T18:32:32.578+05:00  INFO 48787 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 1 JPA repository interface.
+2026-11-29T18:32:32.752+05:00  INFO 48787 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-11-29T18:32:32.758+05:00  INFO 48787 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-29T18:32:32.758+05:00  INFO 48787 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2026-11-29T18:32:32.777+05:00  INFO 48787 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-29T18:32:32.778+05:00  INFO 48787 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 436 ms
+2026-11-29T18:32:32.834+05:00  INFO 48787 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-29T18:32:32.849+05:00  INFO 48787 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2026-11-29T18:32:32.858+05:00  INFO 48787 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-11-29T18:32:32.945+05:00  INFO 48787 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-29T18:32:32.954+05:00  INFO 48787 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-29T18:32:32.984+05:00  INFO 48787 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@153cfd86
+2026-11-29T18:32:32.985+05:00  INFO 48787 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-29T18:32:33.007+05:00  INFO 48787 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.7
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-29T18:32:33.298+05:00  INFO 48787 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-29T18:32:33.302+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mset[0m client_min_messages = WARNING
+2026-11-29T18:32:33.303+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
+       [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FKk4uln5aovwa1krclfoun7lcue
+2026-11-29T18:32:33.303+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
+       [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FKikpnftvnce6a55nisf1727aei
+2026-11-29T18:32:33.304+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
+       [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FK43xglk19fy8k3xwixyeup9j6k
+2026-11-29T18:32:33.304+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
+       [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FK5i835rhphgcesotvglejak2rd
+2026-11-29T18:32:33.304+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment [34mcascade[0m
+2026-11-29T18:32:33.304+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment [34mcascade[0m
+2026-11-29T18:32:33.304+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m third_card_payment [34mcascade[0m
+2026-11-29T18:32:33.306+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m third_crypto_payment [34mcascade[0m
+2026-11-29T18:32:33.306+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m users [34mcascade[0m
+2026-11-29T18:32:33.308+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mcreate[0m [34mtable[0m fourth_card_payment (
+        amount [34mnumeric[0m(38,2),
+        id uuid [34mnot[0m [34mnull[0m,
+        user_id uuid,
+        user_user_id uuid,
+        payment_type [34mvarchar[0m(31) [34mnot[0m [34mnull[0m,
+        card_number [34mvarchar[0m(255),
+        card_number [34mvarchar[0m(255),
+        wallet_address [34mvarchar[0m(255),
+        [34mprimary[0m [34mkey[0m (id)
+    )
+2026-11-29T18:32:33.310+05:00  WARN 48787 --- [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
+    create table fourth_card_payment (
+        amount numeric(38,2),
+        id uuid not null,
+        user_id uuid,
+        user_user_id uuid,
+        payment_type varchar(31) not null,
+        card_number varchar(255),
+        card_number varchar(255),
+        wallet_address varchar(255),
+        primary key (id)
+    )" via JDBC [ERROR: column "card_number" specified more than once]
+
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    create table fourth_card_payment (
+        amount numeric(38,2),
+        id uuid not null,
+        user_id uuid,
+        user_user_id uuid,
+        payment_type varchar(31) not null,
+        card_number varchar(255),
+        card_number varchar(255),
+        wallet_address varchar(255),
+        primary key (id)
+    )" via JDBC [ERROR: column "card_number" specified more than once]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.Helper.applySqlString(Helper.java:233)
+	at org.hibernate.tool.schema.internal.Helper.applySqlStrings(Helper.java:217)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.createTables(SchemaCreatorImpl.java:428)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.createSequencesTablesConstraints(SchemaCreatorImpl.java:344)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.createFromMetadata(SchemaCreatorImpl.java:239)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.performCreation(SchemaCreatorImpl.java:172)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.doCreation(SchemaCreatorImpl.java:142)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.doCreation(SchemaCreatorImpl.java:118)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:250)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1506)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1849)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1798)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:336)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:288)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:334)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:204)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at org.toehisa.userservice.UserServiceApplication.main(UserServiceApplication.java:9)
+Caused by: org.postgresql.util.PSQLException: ERROR: column "card_number" specified more than once
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2420)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:372)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:517)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:434)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:356)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:317)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:312)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:94)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 39 common frames omitted
+
+2026-11-29T18:32:33.311+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mcreate[0m [34mtable[0m fourth_crypto_payment (
+        amount [34mnumeric[0m(38,2),
+        id uuid [34mnot[0m [34mnull[0m,
+        user_id uuid,
+        user_user_id uuid,
+        payment_type [34mvarchar[0m(31) [34mnot[0m [34mnull[0m,
+        card_number [34mvarchar[0m(255),
+        wallet_address [34mvarchar[0m(255),
+        wallet_address [34mvarchar[0m(255),
+        [34mprimary[0m [34mkey[0m (id)
+    )
+2026-11-29T18:32:33.311+05:00  WARN 48787 --- [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
+    create table fourth_crypto_payment (
+        amount numeric(38,2),
+        id uuid not null,
+        user_id uuid,
+        user_user_id uuid,
+        payment_type varchar(31) not null,
+        card_number varchar(255),
+        wallet_address varchar(255),
+        wallet_address varchar(255),
+        primary key (id)
+    )" via JDBC [ERROR: column "wallet_address" specified more than once]
+
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    create table fourth_crypto_payment (
+        amount numeric(38,2),
+        id uuid not null,
+        user_id uuid,
+        user_user_id uuid,
+        payment_type varchar(31) not null,
+        card_number varchar(255),
+        wallet_address varchar(255),
+        wallet_address varchar(255),
+        primary key (id)
+    )" via JDBC [ERROR: column "wallet_address" specified more than once]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:94)
+	at org.hibernate.tool.schema.internal.Helper.applySqlString(Helper.java:233)
+	at org.hibernate.tool.schema.internal.Helper.applySqlStrings(Helper.java:217)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.createTables(SchemaCreatorImpl.java:428)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.createSequencesTablesConstraints(SchemaCreatorImpl.java:344)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.createFromMetadata(SchemaCreatorImpl.java:239)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.performCreation(SchemaCreatorImpl.java:172)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.doCreation(SchemaCreatorImpl.java:142)
+	at org.hibernate.tool.schema.internal.SchemaCreatorImpl.doCreation(SchemaCreatorImpl.java:118)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:250)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1506)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1849)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1798)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:336)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:288)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:334)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:204)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at org.toehisa.userservice.UserServiceApplication.main(UserServiceApplication.java:9)
+Caused by: org.postgresql.util.PSQLException: ERROR: column "wallet_address" specified more than once
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2420)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:372)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:517)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:434)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:356)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:317)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:312)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:94)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
+	... 39 common frames omitted
+
+2026-11-29T18:32:33.311+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mcreate[0m [34mtable[0m third_card_payment (
+        id uuid [34mnot[0m [34mnull[0m,
+        card_number [34mvarchar[0m(255),
+        [34mprimary[0m [34mkey[0m (id)
+    )
+2026-11-29T18:32:33.313+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mcreate[0m [34mtable[0m third_crypto_payment (
+        id uuid [34mnot[0m [34mnull[0m,
+        wallet_address [34mvarchar[0m(255),
+        [34mprimary[0m [34mkey[0m (id)
+    )
+2026-11-29T18:32:33.313+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34mcreate[0m [34mtable[0m users (
+        age [34minteger[0m,
+        created_at [34mtimestamp[0m(6),
+        user_id uuid [34mnot[0m [34mnull[0m,
+        email [34mvarchar[0m(255),
+        first_name [34mvarchar[0m(255),
+        last_name [34mvarchar[0m(255),
+        [34mprimary[0m [34mkey[0m (user_id)
+    )
+2026-11-29T18:32:33.314+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
+       [34madd[0m [34mconstraint[0m FKk4uln5aovwa1krclfoun7lcue 
+       [34mforeign[0m [34mkey[0m (user_user_id) 
+       [34mreferences[0m users
+2026-11-29T18:32:33.314+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
+       [34madd[0m [34mconstraint[0m FKikpnftvnce6a55nisf1727aei 
+       [34mforeign[0m [34mkey[0m (user_id) 
+       [34mreferences[0m users
+2026-11-29T18:32:33.315+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
+       [34madd[0m [34mconstraint[0m FK43xglk19fy8k3xwixyeup9j6k 
+       [34mforeign[0m [34mkey[0m (user_user_id) 
+       [34mreferences[0m users
+2026-11-29T18:32:33.315+05:00 DEBUG 48787 --- [main] org.hibernate.SQL                        : 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
+       [34madd[0m [34mconstraint[0m FK5i835rhphgcesotvglejak2rd 
+       [34mforeign[0m [34mkey[0m (user_id) 
+       [34mreferences[0m users
+2026-11-29T18:32:33.316+05:00  INFO 48787 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-29T18:32:33.436+05:00  WARN 48787 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-29T18:32:33.573+05:00  INFO 48787 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-11-29T18:32:33.578+05:00  INFO 48787 --- [main] o.t.userservice.UserServiceApplication   : Started UserServiceApplication in 1.399 seconds (process running for 1.603)
+2026-11-29T18:32:49.394+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-29T18:32:49.394+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-29T18:32:49.395+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-29T18:32:49.454+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-11-29T18:32:49.467+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-11-29T18:32:49.508+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
+2026-11-29T18:32:49.527+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+2026-11-29T18:32:49.527+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+2026-11-29T18:32:49.527+05:00  INFO 48787 --- [http-nio-8080-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1795959169527
+2026-11-29T18:32:49.620+05:00  INFO 48787 --- [kafka-producer-network-thread | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-11-29T18:32:49.629+05:00 DEBUG 48787 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    [34minsert[0m 
+    [34minto[0m
+        users
+        (age, created_at, email, last_name, first_name, user_id) 
+    [34mvalues[0m
+        (?, ?, ?, ?, ?, ?)
+2026-11-29T18:32:49.632+05:00 TRACE 48787 --- [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [25]
+2026-11-29T18:32:49.632+05:00 TRACE 48787 --- [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-11-29T18:32:49.627086]
+2026-11-29T18:32:49.632+05:00 TRACE 48787 --- [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [ivan@test.ru]
+2026-11-29T18:32:49.632+05:00 TRACE 48787 --- [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [Ivanov]
+2026-11-29T18:32:49.632+05:00 TRACE 48787 --- [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [Ivan]
+2026-11-29T18:32:49.632+05:00 TRACE 48787 --- [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (6:UUID) <- [ba5b4890-cfe2-4425-8c59-c85458b24d04]
+2026-11-29T18:32:49.723+05:00  INFO 48787 --- [kafka-producer-network-thread | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 0 with epoch 0
+2026-11-29T18:34:21.061+05:00 DEBUG 48787 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    [34minsert[0m 
+    [34minto[0m
+        users
+        (age, created_at, email, last_name, first_name, user_id) 
+    [34mvalues[0m
+        (?, ?, ?, ?, ?, ?)
+2026-11-29T18:34:21.062+05:00 TRACE 48787 --- [http-nio-8080-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [25]
+2026-11-29T18:34:21.062+05:00 TRACE 48787 --- [http-nio-8080-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-11-29T18:34:21.061719]
+2026-11-29T18:34:21.062+05:00 TRACE 48787 --- [http-nio-8080-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [ivan@test.ru]
+2026-11-29T18:34:21.062+05:00 TRACE 48787 --- [http-nio-8080-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [Ivanov]
+2026-11-29T18:34:21.062+05:00 TRACE 48787 --- [http-nio-8080-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [Ivan]
+2026-11-29T18:34:21.062+05:00 TRACE 48787 --- [http-nio-8080-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (6:UUID) <- [b93624a3-cc91-4d95-86a0-21ee15e82c73]
+2026-11-29T18:35:29.890+05:00 DEBUG 48787 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    [34mselect[0m
+        u1_0.user_id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.last_name,
+        u1_0.first_name 
+    [34mfrom[0m
+        users u1_0 
+    [34mwhere[0m
+        u1_0.user_id=?
+2026-11-29T18:35:29.890+05:00 TRACE 48787 --- [http-nio-8080-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:UUID) <- [b93624a3-cc91-4d95-86a0-21ee15e82c73]
+2026-11-29T18:35:29.900+05:00 DEBUG 48787 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    [34mdelete[0m 
+    [34mfrom[0m
+        users 
+    [34mwhere[0m
+        user_id=?
+2026-11-29T18:35:29.900+05:00 TRACE 48787 --- [http-nio-8080-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:UUID) <- [b93624a3-cc91-4d95-86a0-21ee15e82c73]
+2026-11-29T18:38:17.980+05:00  INFO 48787 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-29T18:38:17.981+05:00  INFO 48787 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-11-29T18:38:17.982+05:00  INFO 48787 --- [SpringApplicationShutdownHook] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2026-11-29T18:38:17.985+05:00  INFO 48787 --- [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-11-29T18:38:17.985+05:00  INFO 48787 --- [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-11-29T18:38:17.985+05:00  INFO 48787 --- [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-11-29T18:38:17.985+05:00  INFO 48787 --- [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-11-29T18:38:17.986+05:00  INFO 48787 --- [SpringApplicationShutdownHook] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for producer-1 unregistered
+2026-11-29T18:38:17.987+05:00  INFO 48787 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-29T18:38:17.987+05:00  INFO 48787 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-29T18:38:17.989+05:00  INFO 48787 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
