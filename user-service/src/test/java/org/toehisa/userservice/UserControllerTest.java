@@ -38,7 +38,7 @@ class UserControllerTest {
     private UserService userService;
 
     @Test
-    @DisplayName("POST /api/users -> 201 Created и JSON с пользователем")
+    @DisplayName("POST /api/users -> 201 Created и JSON с пользователем и HATEOAS-ссылками")
     void createUser_Returns201() throws Exception {
         UUID id = UUID.randomUUID();
         UserRequestDto request = new UserRequestDto("Иван", "Иванов", "ivan@test.ru", 25);
@@ -52,11 +52,13 @@ class UserControllerTest {
                 .andExpect(status().isCreated())
                 .andExpect(jsonPath("$.id").value(id.toString()))
                 .andExpect(jsonPath("$.name").value("Иван"))
-                .andExpect(jsonPath("$.age").value(25));
+                .andExpect(jsonPath("$.age").value(25))
+                .andExpect(jsonPath("$._links.self.href").exists())
+                .andExpect(jsonPath("$._links.users.href").exists());
     }
 
     @Test
-    @DisplayName("GET /api/users/{id} -> 200 OK")
+    @DisplayName("GET /api/users/{id} -> 200 OK с HATEOAS-ссылками")
     void getById_Returns200() throws Exception {
         UUID id = UUID.randomUUID();
         UserResponseDto response = new UserResponseDto(id, "Иван", "Иванов", "ivan@test.ru", 25, LocalDateTime.now());
@@ -66,7 +68,9 @@ class UserControllerTest {
         mockMvc.perform(get("/api/users/{id}", id))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.id").value(id.toString()))
-                .andExpect(jsonPath("$.email").value("ivan@test.ru"));
+                .andExpect(jsonPath("$.email").value("ivan@test.ru"))
+                .andExpect(jsonPath("$._links.self.href").exists())
+                .andExpect(jsonPath("$._links.users.href").exists());
     }
 
     @Test
@@ -81,15 +85,16 @@ class UserControllerTest {
     }
 
     @Test
-    @DisplayName("GET /api/users -> 200 OK и список")
+    @DisplayName("GET /api/users -> 200 OK и HATEOAS CollectionModel")
     void getAll_Returns200() throws Exception {
         UserResponseDto u1 = new UserResponseDto(UUID.randomUUID(), "Иван", "Иванов", "ivan@test.ru", 25, LocalDateTime.now());
         when(userService.getAllUsers()).thenReturn(List.of(u1));
 
         mockMvc.perform(get("/api/users"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.length()").value(1))
-                .andExpect(jsonPath("$[0].name").value("Иван"));
+                .andExpect(jsonPath("$._embedded.userResponseDtoList.length()").value(1))
+                .andExpect(jsonPath("$._embedded.userResponseDtoList[0].name").value("Иван"))
+                .andExpect(jsonPath("$._links.self.href").exists());
     }
 
     @Test
@@ -106,7 +111,8 @@ class UserControllerTest {
                         .content(objectMapper.writeValueAsString(request)))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.name").value("Пётр"))
-                .andExpect(jsonPath("$.age").value(30));
+                .andExpect(jsonPath("$.age").value(30))
+                .andExpect(jsonPath("$._links.self.href").exists());
     }
 
     @Test
