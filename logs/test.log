@@ -1,21 +1,24 @@
-2026-12-06T23:23:46.552+05:00  INFO 196748 --- [main] o.t.userservice.UserServiceApplication   : Starting UserServiceApplication using Java 21.0.13.1 with PID 196748 (/home/toehisa/IdeaProjects/hibernate-user-service/user-service/target/classes started by toehisa in /home/toehisa/IdeaProjects/hibernate-user-service)
-2026-12-06T23:23:46.553+05:00 DEBUG 196748 --- [main] o.t.userservice.UserServiceApplication   : Running with Spring Boot v3.4.0, Spring v6.2.0
-2026-12-06T23:23:46.553+05:00  INFO 196748 --- [main] o.t.userservice.UserServiceApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-06T23:23:46.859+05:00  INFO 196748 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-06T23:23:46.882+05:00  INFO 196748 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
-2026-12-06T23:23:47.078+05:00  INFO 196748 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
-2026-12-06T23:23:47.083+05:00  INFO 196748 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-06T23:23:47.083+05:00  INFO 196748 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
-2026-12-06T23:23:47.104+05:00  INFO 196748 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2026-12-06T23:23:47.104+05:00  INFO 196748 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 529 ms
-2026-12-06T23:23:47.159+05:00  INFO 196748 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-12-06T23:23:47.178+05:00  INFO 196748 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
-2026-12-06T23:23:47.190+05:00  INFO 196748 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-12-06T23:23:47.272+05:00  INFO 196748 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-06T23:23:47.282+05:00  INFO 196748 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-06T23:23:47.311+05:00  INFO 196748 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@70c205bf
-2026-12-06T23:23:47.312+05:00  INFO 196748 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-06T23:23:47.334+05:00  INFO 196748 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-13T22:07:55.047+05:00  INFO 245818 --- [user-service] [main] o.t.userservice.UserServiceApplication   : Starting UserServiceApplication using Java 21.0.13.1 with PID 245818 (/home/toehisa/IdeaProjects/hibernate-user-service/user-service/target/classes started by toehisa in /home/toehisa/IdeaProjects/hibernate-user-service)
+2026-12-13T22:07:55.047+05:00 DEBUG 245818 --- [user-service] [main] o.t.userservice.UserServiceApplication   : Running with Spring Boot v3.4.0, Spring v6.2.0
+2026-12-13T22:07:55.048+05:00  INFO 245818 --- [user-service] [main] o.t.userservice.UserServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T22:07:55.060+05:00  INFO 245818 --- [user-service] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://127.0.0.1:8888
+2026-12-13T22:07:55.060+05:00  INFO 245818 --- [user-service] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=user-service, profiles=[default], label=null, version=null, state=null
+2026-12-13T22:07:55.330+05:00  INFO 245818 --- [user-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T22:07:55.374+05:00  INFO 245818 --- [user-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 1 JPA repository interface.
+2026-12-13T22:07:55.470+05:00  INFO 245818 --- [user-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1a31b9bd-5cde-3a69-bad9-5e7b61e8edf3
+2026-12-13T22:07:55.609+05:00  INFO 245818 --- [user-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-12-13T22:07:55.615+05:00  INFO 245818 --- [user-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-13T22:07:55.615+05:00  INFO 245818 --- [user-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2026-12-13T22:07:55.637+05:00  INFO 245818 --- [user-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-13T22:07:55.638+05:00  INFO 245818 --- [user-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 576 ms
+2026-12-13T22:07:55.691+05:00  INFO 245818 --- [user-service] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T22:07:55.706+05:00  INFO 245818 --- [user-service] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2026-12-13T22:07:55.715+05:00  INFO 245818 --- [user-service] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T22:07:55.795+05:00  INFO 245818 --- [user-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T22:07:55.804+05:00  INFO 245818 --- [user-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-13T22:07:55.832+05:00  INFO 245818 --- [user-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@45cf0c15
+2026-12-13T22:07:55.832+05:00  INFO 245818 --- [user-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-13T22:07:55.854+05:00  INFO 245818 --- [user-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 18.7
@@ -23,32 +26,32 @@
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-06T23:23:47.626+05:00  INFO 196748 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-06T23:23:47.630+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.159+05:00  INFO 245818 --- [user-service] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-13T22:07:56.163+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mset[0m client_min_messages = WARNING
-2026-12-06T23:23:47.631+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.164+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
        [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FKk4uln5aovwa1krclfoun7lcue
-2026-12-06T23:23:47.631+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.164+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
        [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FKikpnftvnce6a55nisf1727aei
-2026-12-06T23:23:47.631+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.164+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
        [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FK43xglk19fy8k3xwixyeup9j6k
-2026-12-06T23:23:47.631+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.164+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
        [34mdrop[0m [34mconstraint[0m [34mif[0m [34mexists[0m FK5i835rhphgcesotvglejak2rd
-2026-12-06T23:23:47.631+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.164+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment [34mcascade[0m
-2026-12-06T23:23:47.632+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.164+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment [34mcascade[0m
-2026-12-06T23:23:47.632+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.165+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m third_card_payment [34mcascade[0m
-2026-12-06T23:23:47.632+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.165+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m third_crypto_payment [34mcascade[0m
-2026-12-06T23:23:47.633+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.166+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mdrop[0m [34mtable[0m [34mif[0m [34mexists[0m users [34mcascade[0m
-2026-12-06T23:23:47.635+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.168+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mcreate[0m [34mtable[0m fourth_card_payment (
         amount [34mnumeric[0m(38,2),
         id uuid [34mnot[0m [34mnull[0m,
@@ -60,7 +63,7 @@
         wallet_address [34mvarchar[0m(255),
         [34mprimary[0m [34mkey[0m (id)
     )
-2026-12-06T23:23:47.636+05:00  WARN 196748 --- [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
+2026-12-13T22:07:56.169+05:00  WARN 245818 --- [user-service] [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
     create table fourth_card_payment (
         amount numeric(38,2),
         id uuid not null,
@@ -140,7 +143,7 @@ Caused by: org.postgresql.util.PSQLException: ERROR: column "card_number" specif
 	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
 	... 39 common frames omitted
 
-2026-12-06T23:23:47.637+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.170+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mcreate[0m [34mtable[0m fourth_crypto_payment (
         amount [34mnumeric[0m(38,2),
         id uuid [34mnot[0m [34mnull[0m,
@@ -152,7 +155,7 @@ Caused by: org.postgresql.util.PSQLException: ERROR: column "card_number" specif
         wallet_address [34mvarchar[0m(255),
         [34mprimary[0m [34mkey[0m (id)
     )
-2026-12-06T23:23:47.637+05:00  WARN 196748 --- [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
+2026-12-13T22:07:56.170+05:00  WARN 245818 --- [user-service] [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
     create table fourth_crypto_payment (
         amount numeric(38,2),
         id uuid not null,
@@ -232,19 +235,19 @@ Caused by: org.postgresql.util.PSQLException: ERROR: column "wallet_address" spe
 	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80)
 	... 39 common frames omitted
 
-2026-12-06T23:23:47.637+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.170+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mcreate[0m [34mtable[0m third_card_payment (
         id uuid [34mnot[0m [34mnull[0m,
         card_number [34mvarchar[0m(255),
         [34mprimary[0m [34mkey[0m (id)
     )
-2026-12-06T23:23:47.638+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.171+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mcreate[0m [34mtable[0m third_crypto_payment (
         id uuid [34mnot[0m [34mnull[0m,
         wallet_address [34mvarchar[0m(255),
         [34mprimary[0m [34mkey[0m (id)
     )
-2026-12-06T23:23:47.639+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.171+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34mcreate[0m [34mtable[0m users (
         age [34minteger[0m,
         created_at [34mtimestamp[0m(6),
@@ -254,36 +257,487 @@ Caused by: org.postgresql.util.PSQLException: ERROR: column "wallet_address" spe
         last_name [34mvarchar[0m(255),
         [34mprimary[0m [34mkey[0m (user_id)
     )
-2026-12-06T23:23:47.640+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.172+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
        [34madd[0m [34mconstraint[0m FKk4uln5aovwa1krclfoun7lcue 
        [34mforeign[0m [34mkey[0m (user_user_id) 
        [34mreferences[0m users
-2026-12-06T23:23:47.640+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.172+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_card_payment 
        [34madd[0m [34mconstraint[0m FKikpnftvnce6a55nisf1727aei 
        [34mforeign[0m [34mkey[0m (user_id) 
        [34mreferences[0m users
-2026-12-06T23:23:47.640+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.172+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
        [34madd[0m [34mconstraint[0m FK43xglk19fy8k3xwixyeup9j6k 
        [34mforeign[0m [34mkey[0m (user_user_id) 
        [34mreferences[0m users
-2026-12-06T23:23:47.640+05:00 DEBUG 196748 --- [main] org.hibernate.SQL                        : 
+2026-12-13T22:07:56.173+05:00 DEBUG 245818 --- [user-service] [main] org.hibernate.SQL                        : 
     [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m fourth_crypto_payment 
        [34madd[0m [34mconstraint[0m FK5i835rhphgcesotvglejak2rd 
        [34mforeign[0m [34mkey[0m (user_id) 
        [34mreferences[0m users
-2026-12-06T23:23:47.641+05:00  INFO 196748 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-06T23:23:47.775+05:00  WARN 196748 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-06T23:23:47.990+05:00  INFO 196748 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
-2026-12-06T23:23:47.995+05:00  INFO 196748 --- [main] o.t.userservice.UserServiceApplication   : Started UserServiceApplication in 1.589 seconds (process running for 1.759)
-2026-12-06T23:24:04.215+05:00  INFO 196748 --- [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-06T23:24:04.215+05:00  INFO 196748 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-06T23:24:04.215+05:00  INFO 196748 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
-2026-12-06T23:24:04.521+05:00  INFO 196748 --- [http-nio-8082-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 115 ms
-2026-12-06T23:24:46.450+05:00  INFO 196748 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-06T23:24:46.451+05:00  INFO 196748 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2026-12-06T23:24:46.453+05:00  INFO 196748 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-06T23:24:46.454+05:00  INFO 196748 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-06T23:24:46.456+05:00  INFO 196748 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-13T22:07:56.173+05:00  INFO 245818 --- [user-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T22:07:56.304+05:00  WARN 245818 --- [user-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T22:07:56.544+05:00  INFO 245818 --- [user-service] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-13T22:07:56.560+05:00  WARN 245818 --- [user-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-13T22:07:56.570+05:00  INFO 245818 --- [user-service] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-13T22:07:56.578+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-13T22:07:56.579+05:00  INFO 245818 --- [user-service] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-13T22:07:56.581+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-13T22:07:56.581+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-13T22:07:56.581+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-13T22:07:56.581+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-13T22:07:56.581+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-13T22:07:56.581+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-13T22:07:56.581+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-13T22:07:56.666+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-13T22:07:56.667+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-13T22:07:56.667+05:00  INFO 245818 --- [user-service] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-13T22:07:56.667+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1797181676667 with initial instances count: 0
+2026-12-13T22:07:56.669+05:00  INFO 245818 --- [user-service] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2026-12-13T22:07:56.669+05:00  INFO 245818 --- [user-service] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797181676669, current=UP, previous=STARTING]
+2026-12-13T22:07:56.669+05:00  INFO 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/cachyos.lan:user-service:8082: registering service...
+2026-12-13T22:07:56.674+05:00  INFO 245818 --- [user-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-12-13T22:07:56.675+05:00  INFO 245818 --- [user-service] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8082
+2026-12-13T22:07:56.682+05:00  INFO 245818 --- [user-service] [main] o.t.userservice.UserServiceApplication   : Started UserServiceApplication in 1.969 seconds (process running for 2.226)
+2026-12-13T22:07:56.684+05:00  INFO 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/cachyos.lan:user-service:8082 - registration status: 204
+2026-12-13T22:08:26.667+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-13T22:08:26.667+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-13T22:08:26.667+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-13T22:08:26.667+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-13T22:08:26.667+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-13T22:08:26.667+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-12-13T22:08:26.667+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-13T22:08:26.675+05:00  INFO 245818 --- [user-service] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-13T22:08:39.898+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-13T22:08:39.899+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-13T22:08:39.899+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-13T22:08:39.934+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [127.0.0.1:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = user-service-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-13T22:08:39.946+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-13T22:08:39.990+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=user-service-producer-1] Instantiated an idempotent producer.
+2026-12-13T22:08:40.004+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+2026-12-13T22:08:40.004+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+2026-12-13T22:08:40.004+05:00  INFO 245818 --- [user-service] [http-nio-8082-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1797181720003
+2026-12-13T22:08:40.090+05:00  INFO 245818 --- [user-service] [kafka-producer-network-thread | user-service-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=user-service-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-13T22:08:40.100+05:00 DEBUG 245818 --- [user-service] [http-nio-8082-exec-1] org.hibernate.SQL                        : 
+    [34minsert[0m 
+    [34minto[0m
+        users
+        (age, created_at, email, last_name, first_name, user_id) 
+    [34mvalues[0m
+        (?, ?, ?, ?, ?, ?)
+2026-12-13T22:08:40.102+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [28]
+2026-12-13T22:08:40.103+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-12-13T22:08:40.098096]
+2026-12-13T22:08:40.103+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [oleg@test.ru]
+2026-12-13T22:08:40.103+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [Olegov]
+2026-12-13T22:08:40.103+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [Oleg]
+2026-12-13T22:08:40.103+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (6:UUID) <- [09a2135c-1c7e-4eab-89f4-1ccf9bda654a]
+2026-12-13T22:08:40.193+05:00  INFO 245818 --- [user-service] [kafka-producer-network-thread | user-service-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=user-service-producer-1] ProducerId set to 0 with epoch 0
+2026-12-13T22:08:50.746+05:00 DEBUG 245818 --- [user-service] [http-nio-8082-exec-2] org.hibernate.SQL                        : 
+    [34mselect[0m
+        u1_0.user_id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.last_name,
+        u1_0.first_name 
+    [34mfrom[0m
+        users u1_0
+2026-12-13T22:12:56.582+05:00  INFO 245818 --- [user-service] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-13T22:13:27.740+05:00 DEBUG 245818 --- [user-service] [http-nio-8082-exec-4] org.hibernate.SQL                        : 
+    [34minsert[0m 
+    [34minto[0m
+        users
+        (age, created_at, email, last_name, first_name, user_id) 
+    [34mvalues[0m
+        (?, ?, ?, ?, ?, ?)
+2026-12-13T22:13:27.740+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [25]
+2026-12-13T22:13:27.740+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-12-13T22:13:27.740142]
+2026-12-13T22:13:27.740+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [ivan@test.ru]
+2026-12-13T22:13:27.740+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [Ivanov]
+2026-12-13T22:13:27.740+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [Ivan]
+2026-12-13T22:13:27.740+05:00 TRACE 245818 --- [user-service] [http-nio-8082-exec-4] org.hibernate.orm.jdbc.bind              : binding parameter (6:UUID) <- [499ab4da-c2f0-4f3b-89dd-cdfcdb99f853]
+2026-12-13T22:14:15.582+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application USER-SERVICE with eureka with status DOWN
+2026-12-13T22:14:15.582+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1797182055582, current=DOWN, previous=UP]
+2026-12-13T22:14:15.582+05:00  INFO 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/cachyos.lan:user-service:8082: registering service...
+2026-12-13T22:14:15.583+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-13T22:14:15.585+05:00  INFO 245818 --- [user-service] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-12-13T22:14:15.586+05:00  INFO 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://127.0.0.1:8761/eureka/} exception=I/O error on POST request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE": 127.0.0.1:8761 failed to respond stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE": 127.0.0.1:8761 failed to respond
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.core5.http.NoHttpResponseException: 127.0.0.1:8761 failed to respond
+	at org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:333)
+	at org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:193)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:791)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)
+	at org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:121)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:199)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:150)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:174)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:141)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 21 more
+
+2026-12-13T22:14:15.587+05:00  WARN 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE": 127.0.0.1:8761 failed to respond
+2026-12-13T22:14:15.590+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=user-service-producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2026-12-13T22:14:15.594+05:00  INFO 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://127.0.0.1:8761/eureka/}, exception=I/O error on POST request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE": Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed) stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE": Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed)
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:216)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:490)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:150)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:174)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:141)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 22 more
+
+2026-12-13T22:14:15.594+05:00  WARN 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE": Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed)
+2026-12-13T22:14:15.594+05:00  WARN 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/cachyos.lan:user-service:8082 - registration failed Cannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026-12-13T22:14:15.594+05:00  WARN 245818 --- [user-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.discovery.InstanceInfoReplicator     : There was a problem with the instance info replicator
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026-12-13T22:14:15.595+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-13T22:14:15.595+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-13T22:14:15.595+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-13T22:14:15.595+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-13T22:14:15.596+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for user-service-producer-1 unregistered
+2026-12-13T22:14:15.598+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T22:14:15.599+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-13T22:14:15.603+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-13T22:14:15.603+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-13T22:14:18.604+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-13T22:14:18.607+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://127.0.0.1:8761/eureka/}, exception=I/O error on DELETE request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE/cachyos.lan:user-service:8082": Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed) stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE/cachyos.lan:user-service:8082": Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed)
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.cancel(RestTemplateEurekaHttpClient.java:100)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:667)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:624)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1363)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:583)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1356)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1219)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1180)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:145)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:114)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:216)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:490)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:150)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:174)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:141)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 38 more
+
+2026-12-13T22:14:18.607+05:00  WARN 245818 --- [user-service] [SpringApplicationShutdownHook] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on DELETE request for "http://127.0.0.1:8761/eureka/apps/USER-SERVICE/cachyos.lan:user-service:8082": Connect to http://127.0.0.1:8761 [/127.0.0.1] failed: Connection refused (connect failed)
+2026-12-13T22:14:18.607+05:00 ERROR 245818 --- [user-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/cachyos.lan:user-service:8082 - de-registration failedCannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:667)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:624)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1363)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:583)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1356)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1219)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1180)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:145)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:114)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026-12-13T22:14:18.607+05:00  INFO 245818 --- [user-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
