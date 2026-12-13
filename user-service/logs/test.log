@@ -1,0 +1,174 @@
+2026-12-13T21:35:43.339+05:00  INFO 233668 --- [main] o.t.userservice.UserControllerTest       : Starting UserControllerTest using Java 21.0.13.1 with PID 233668 (started by toehisa in /home/toehisa/IdeaProjects/hibernate-user-service/user-service)
+2026-12-13T21:35:43.339+05:00 DEBUG 233668 --- [main] o.t.userservice.UserControllerTest       : Running with Spring Boot v3.4.0, Spring v6.2.0
+2026-12-13T21:35:43.340+05:00  INFO 233668 --- [main] o.t.userservice.UserControllerTest       : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T21:35:43.786+05:00  INFO 233668 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-13T21:35:43.786+05:00  INFO 233668 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-13T21:35:43.787+05:00  INFO 233668 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-13T21:35:43.795+05:00  INFO 233668 --- [main] o.t.userservice.UserControllerTest       : Started UserControllerTest in 0.478 seconds (process running for 3.719)
+2026-12-13T21:35:43.977+05:00  INFO 233668 --- [main] tc.postgres:16-alpine                    : Creating container for image: postgres:16-alpine
+2026-12-13T21:35:44.015+05:00  INFO 233668 --- [main] tc.postgres:16-alpine                    : Container postgres:16-alpine is starting: d618977cbccb9d845bf89c54afe6fea04aed62986a00e4c9ff261a16b97f529b
+2026-12-13T21:35:44.779+05:00  INFO 233668 --- [main] tc.postgres:16-alpine                    : Container postgres:16-alpine started in PT0.802229202S
+2026-12-13T21:35:44.780+05:00  INFO 233668 --- [main] tc.postgres:16-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:32770/test?loggerLevel=OFF)
+2026-12-13T21:35:44.783+05:00  INFO 233668 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T21:35:44.784+05:00  WARN 233668 --- [main] org.hibernate.orm.connections.pooling    : HHH10001002: Using built-in connection pool (not intended for production use)
+2026-12-13T21:35:44.818+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:32770/test?loggerLevel=OFF]
+	Database driver: org.postgresql.Driver
+	Database version: 16.16
+	Autocommit mode: false
+	Isolation level: undefined/unknown
+	Minimum pool size: 1
+	Maximum pool size: 20
+2026-12-13T21:35:44.854+05:00  INFO 233668 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-13T21:35:44.854+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : set client_min_messages = WARNING
+2026-12-13T21:35:44.855+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@3d2162c5] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.855+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists payments drop constraint if exists FKj94hgy9v5fw1munb90tar2eje
+2026-12-13T21:35:44.856+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists ThirdCardPayment drop constraint if exists FK1011e79xkg611kxrqwb5uyvpn
+2026-12-13T21:35:44.856+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists ThirdCryptoPayment drop constraint if exists FK7530qvq67gj0whrpgc1sgk9us
+2026-12-13T21:35:44.856+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists payments cascade
+2026-12-13T21:35:44.856+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists ThirdCardPayment cascade
+2026-12-13T21:35:44.856+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists ThirdCryptoPayment cascade
+2026-12-13T21:35:44.856+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists users cascade
+2026-12-13T21:35:44.857+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table payments (amount numeric(38,2), id uuid not null, user_id uuid, primary key (id))
+2026-12-13T21:35:44.857+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@49e4b332] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.858+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table ThirdCardPayment (id uuid not null, card_number varchar(255), primary key (id))
+2026-12-13T21:35:44.859+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table ThirdCryptoPayment (id uuid not null, wallet_address varchar(255), primary key (id))
+2026-12-13T21:35:44.859+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table users (age integer, created_at timestamp(6), user_id uuid not null, email varchar(255), first_name varchar(255), last_name varchar(255), primary key (user_id))
+2026-12-13T21:35:44.860+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists payments add constraint FKj94hgy9v5fw1munb90tar2eje foreign key (user_id) references users
+2026-12-13T21:35:44.861+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists ThirdCardPayment add constraint FK1011e79xkg611kxrqwb5uyvpn foreign key (id) references payments
+2026-12-13T21:35:44.861+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists ThirdCryptoPayment add constraint FK7530qvq67gj0whrpgc1sgk9us foreign key (id) references payments
+2026-12-13T21:35:44.864+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into users (age,created_at,email,last_name,first_name,user_id) values (?,?,?,?,?,?)
+2026-12-13T21:35:44.864+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [25]
+2026-12-13T21:35:44.864+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-12-13T21:35:44.864026]
+2026-12-13T21:35:44.864+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [valera@example.com]
+2026-12-13T21:35:44.864+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [Жмышенко]
+2026-12-13T21:35:44.864+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [Валера]
+2026-12-13T21:35:44.864+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (6:UUID) <- [c9f83ccb-6380-4ac6-9bf3-b56493be30ba]
+2026-12-13T21:35:44.865+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into payments (amount,user_id,id) values (?,?,?)
+2026-12-13T21:35:44.866+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:NUMERIC) <- [null]
+2026-12-13T21:35:44.866+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [c9f83ccb-6380-4ac6-9bf3-b56493be30ba]
+2026-12-13T21:35:44.866+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:UUID) <- [1ce452d4-91d8-4df7-9702-b1a65af738fe]
+2026-12-13T21:35:44.866+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into ThirdCardPayment (card_number,id) values (?,?)
+2026-12-13T21:35:44.866+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [1111-2222-3333-4444]
+2026-12-13T21:35:44.866+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [1ce452d4-91d8-4df7-9702-b1a65af738fe]
+2026-12-13T21:35:44.867+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into payments (amount,user_id,id) values (?,?,?)
+2026-12-13T21:35:44.867+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:NUMERIC) <- [null]
+2026-12-13T21:35:44.867+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [c9f83ccb-6380-4ac6-9bf3-b56493be30ba]
+2026-12-13T21:35:44.867+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:UUID) <- [76d9e1b2-7776-46ac-bb74-ad87e4199415]
+2026-12-13T21:35:44.867+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into ThirdCryptoPayment (wallet_address,id) values (?,?)
+2026-12-13T21:35:44.867+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [bc1qxy2kgdy...]
+2026-12-13T21:35:44.867+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [76d9e1b2-7776-46ac-bb74-ad87e4199415]
+2026-12-13T21:35:44.875+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema = 'public' AND table_name LIKE '%payment%' ORDER BY table_name, ordinal_position
+2026-12-13T21:35:44.887+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : set client_min_messages = WARNING
+2026-12-13T21:35:44.887+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@4a28852d] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.887+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists payments drop constraint if exists FKj94hgy9v5fw1munb90tar2eje
+2026-12-13T21:35:44.888+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists ThirdCardPayment drop constraint if exists FK1011e79xkg611kxrqwb5uyvpn
+2026-12-13T21:35:44.888+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists ThirdCryptoPayment drop constraint if exists FK7530qvq67gj0whrpgc1sgk9us
+2026-12-13T21:35:44.889+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists payments cascade
+2026-12-13T21:35:44.889+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists ThirdCardPayment cascade
+2026-12-13T21:35:44.889+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists ThirdCryptoPayment cascade
+2026-12-13T21:35:44.890+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists users cascade
+2026-12-13T21:35:44.893+05:00  INFO 233668 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T21:35:44.894+05:00  WARN 233668 --- [main] org.hibernate.orm.connections.pooling    : HHH10001002: Using built-in connection pool (not intended for production use)
+2026-12-13T21:35:44.903+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:32770/test?loggerLevel=OFF]
+	Database driver: org.postgresql.Driver
+	Database version: 16.16
+	Autocommit mode: false
+	Isolation level: undefined/unknown
+	Minimum pool size: 1
+	Maximum pool size: 20
+2026-12-13T21:35:44.927+05:00  INFO 233668 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-13T21:35:44.927+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : set client_min_messages = WARNING
+2026-12-13T21:35:44.927+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@57a22410] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.927+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists payments drop constraint if exists FKqggb2rhfx6rn2qdx60xbmn4sd
+2026-12-13T21:35:44.928+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists payments cascade
+2026-12-13T21:35:44.928+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists users cascade
+2026-12-13T21:35:44.928+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table payments (amount numeric(38,2), id uuid not null, user_user_id uuid, payment_type varchar(31) not null, card_number varchar(255), wallet_address varchar(255), primary key (id))
+2026-12-13T21:35:44.928+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@2e138608] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.930+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table users (age integer, created_at timestamp(6), user_id uuid not null, email varchar(255), first_name varchar(255), last_name varchar(255), primary key (user_id))
+2026-12-13T21:35:44.930+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists payments add constraint FKqggb2rhfx6rn2qdx60xbmn4sd foreign key (user_user_id) references users
+2026-12-13T21:35:44.932+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into users (age,created_at,email,last_name,first_name,user_id) values (?,?,?,?,?,?)
+2026-12-13T21:35:44.932+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [25]
+2026-12-13T21:35:44.932+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-12-13T21:35:44.932245]
+2026-12-13T21:35:44.932+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [valera@example.com]
+2026-12-13T21:35:44.932+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [Жмышенко]
+2026-12-13T21:35:44.932+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [Валера]
+2026-12-13T21:35:44.932+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (6:UUID) <- [b059b37c-b4cd-4332-82c2-ee0978a6ff98]
+2026-12-13T21:35:44.933+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into payments (amount,user_user_id,card_number,payment_type,id) values (?,?,?,'CARD',?)
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:NUMERIC) <- [null]
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [b059b37c-b4cd-4332-82c2-ee0978a6ff98]
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [1111-2222-3333-4444]
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (4:UUID) <- [80b043ec-59b1-4c5c-bd72-c2ecc9194549]
+2026-12-13T21:35:44.933+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into payments (amount,user_user_id,wallet_address,payment_type,id) values (?,?,?,'CRYPTO',?)
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:NUMERIC) <- [null]
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [b059b37c-b4cd-4332-82c2-ee0978a6ff98]
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [bc1qxy2kgdy...]
+2026-12-13T21:35:44.933+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (4:UUID) <- [b3923e35-b985-4a19-b083-a9e4852fefeb]
+2026-12-13T21:35:44.934+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema = 'public' AND table_name LIKE '%payment%' ORDER BY table_name, ordinal_position
+2026-12-13T21:35:44.940+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : set client_min_messages = WARNING
+2026-12-13T21:35:44.940+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@641f9947] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.941+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists payments drop constraint if exists FKqggb2rhfx6rn2qdx60xbmn4sd
+2026-12-13T21:35:44.941+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists payments cascade
+2026-12-13T21:35:44.942+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists users cascade
+2026-12-13T21:35:44.944+05:00  INFO 233668 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T21:35:44.945+05:00  WARN 233668 --- [main] org.hibernate.orm.connections.pooling    : HHH10001002: Using built-in connection pool (not intended for production use)
+2026-12-13T21:35:44.950+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:32770/test?loggerLevel=OFF]
+	Database driver: org.postgresql.Driver
+	Database version: 16.16
+	Autocommit mode: false
+	Isolation level: undefined/unknown
+	Minimum pool size: 1
+	Maximum pool size: 20
+2026-12-13T21:35:44.977+05:00  INFO 233668 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-13T21:35:44.977+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : set client_min_messages = WARNING
+2026-12-13T21:35:44.977+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@32a8ce3] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.978+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists FourthCardPayment drop constraint if exists FK5q8mnkmk7ygu8x5giyvf2qe3b
+2026-12-13T21:35:44.978+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists FourthCryptoPayment drop constraint if exists FKsr2fq6236lw7kmvxwumjcmi3j
+2026-12-13T21:35:44.978+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists FourthCardPayment cascade
+2026-12-13T21:35:44.978+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists FourthCryptoPayment cascade
+2026-12-13T21:35:44.978+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists users cascade
+2026-12-13T21:35:44.978+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table FourthCardPayment (amount numeric(38,2), id uuid not null, user_user_id uuid, card_number varchar(255), primary key (id))
+2026-12-13T21:35:44.978+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@258227dd] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.980+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table FourthCryptoPayment (amount numeric(38,2), id uuid not null, user_user_id uuid, wallet_address varchar(255), primary key (id))
+2026-12-13T21:35:44.981+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : create table users (age integer, created_at timestamp(6), user_id uuid not null, email varchar(255), first_name varchar(255), last_name varchar(255), primary key (user_id))
+2026-12-13T21:35:44.982+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists FourthCardPayment add constraint FK5q8mnkmk7ygu8x5giyvf2qe3b foreign key (user_user_id) references users
+2026-12-13T21:35:44.983+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists FourthCryptoPayment add constraint FKsr2fq6236lw7kmvxwumjcmi3j foreign key (user_user_id) references users
+2026-12-13T21:35:44.985+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into users (age,created_at,email,last_name,first_name,user_id) values (?,?,?,?,?,?)
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [25]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-12-13T21:35:44.985053]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [valera@example.com]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [Жмышенко]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [Валера]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (6:UUID) <- [b63d88bb-f0d6-4459-8b75-2687363ba4f4]
+2026-12-13T21:35:44.985+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into FourthCardPayment (amount,user_user_id,card_number,id) values (?,?,?,?)
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:NUMERIC) <- [null]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [b63d88bb-f0d6-4459-8b75-2687363ba4f4]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [1111-2222-3333-4444]
+2026-12-13T21:35:44.985+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (4:UUID) <- [417538d1-da0c-4505-b8d6-d60126929ea4]
+2026-12-13T21:35:44.986+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : insert into FourthCryptoPayment (amount,user_user_id,wallet_address,id) values (?,?,?,?)
+2026-12-13T21:35:44.986+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (1:NUMERIC) <- [null]
+2026-12-13T21:35:44.986+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (2:UUID) <- [b63d88bb-f0d6-4459-8b75-2687363ba4f4]
+2026-12-13T21:35:44.986+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [bc1qxy2kgdy...]
+2026-12-13T21:35:44.986+05:00 TRACE 233668 --- [main] org.hibernate.orm.jdbc.bind              : binding parameter (4:UUID) <- [2f980d54-391c-48d8-a06b-f608bfe62c8d]
+2026-12-13T21:35:44.987+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema = 'public' AND table_name LIKE '%payment%' ORDER BY table_name, ordinal_position
+2026-12-13T21:35:44.993+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : set client_min_messages = WARNING
+2026-12-13T21:35:44.993+05:00  INFO 233668 --- [main] org.hibernate.orm.connections.access     : HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@5f1908c5] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-13T21:35:44.993+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists FourthCardPayment drop constraint if exists FK5q8mnkmk7ygu8x5giyvf2qe3b
+2026-12-13T21:35:44.994+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : alter table if exists FourthCryptoPayment drop constraint if exists FKsr2fq6236lw7kmvxwumjcmi3j
+2026-12-13T21:35:44.994+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists FourthCardPayment cascade
+2026-12-13T21:35:44.995+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists FourthCryptoPayment cascade
+2026-12-13T21:35:44.995+05:00 DEBUG 233668 --- [main] org.hibernate.SQL                        : drop table if exists users cascade
+2026-12-13T21:35:45.300+05:00  INFO 233668 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T21:35:45.301+05:00 DEBUG 233668 --- [SpringApplicationShutdownHook] org.hibernate.SQL                        : set client_min_messages = WARNING
+2026-12-13T21:35:45.302+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@282c5075 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.303+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@8df920d (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2d219329 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@226cba82 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3a2c2c7 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2a49ca6f (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@40873ef8 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@7fbb4961 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@60214c26 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-13T21:35:45.304+05:00  WARN 233668 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@71136a8c (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
